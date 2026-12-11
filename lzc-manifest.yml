@@ -8,8 +8,8 @@ application:
       backend: http://viniplay:8998/
 services:
   viniplay:
-    # upstream: ardovini/viniplay:0.11.0
-    image: docker.1ms.run/ardovini/viniplay:0.11.0
+    # upstream: ardovini/viniplay:0.12.0
+    image: docker.1ms.run/ardovini/viniplay:0.12.0
     environment:
       - SESSION_SECRET={{ stable_secret "session_secret" }}
       - VAPID_CONTACT_EMAIL=mailto:your_email@example.com

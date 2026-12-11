@@ -1,5 +1,5 @@
 package: community.lazycat.app.viniplay
-version: 0.11.0
+version: 0.12.0
 name: ViniPlay
 description: "一个功能强大、可自托管的 IPTV 播放器，具有现代化的网络界面"
 min_os_version: "1.5.0"
